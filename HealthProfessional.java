@@ -1,0 +1,37 @@
+/**
+ * Abstract base class representing a generic health professional.
+ * Holds the data common to every professional: a numeric ID, a name,
+ * and the fixed days of the week they work.
+ * Cannot be instantiated directly - every professional must be a specific type.
+ */
+
+public abstract class HealthProfessional {
+    private int id;
+    private String name;
+    private String[] workingDays;
+
+    /**
+     * Creates a health professional with all common details.
+     * @param id unique numeric identifier
+     * @param name the professional's full name
+     * @param workingDays fixed set of working days, e.g. {"Monday", "Wednesday"}
+     */
+
+    public HealthProfessional(int id, String name, String[] workingDays) {
+        this.id = id;
+        this.name = name;
+        this.workingDays = workingDays;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String[] getWorkingDays() {
+        return workingDays;
+    }
+}
