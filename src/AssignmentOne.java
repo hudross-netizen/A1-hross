@@ -11,5 +11,8 @@ public class AssignmentOne {
         System.out.println(gp.getName() + " - " + gp.getRole());
         System.out.println(gp);
 
+        Nurse nurse = new Nurse(102, "Mark Nguyen", new String[]{"Tuesday", "Thursday", "Friday"}, "Emergency");
+        System.out.println(nurse);
+
     }
 }
