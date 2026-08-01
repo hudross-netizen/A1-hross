@@ -14,5 +14,11 @@ public class AssignmentOne {
         Nurse nurse = new Nurse(102, "Mark Nguyen", new String[]{"Tuesday", "Thursday", "Friday"}, "Emergency");
         System.out.println(nurse);
 
+        Surgeon surgeon = new Surgeon(103, "Frank Dean", new String[]{"Thursday", "Friday"}, "Neurosurgery");
+        System.out.println(surgeon);
+
+        Physiotherapist physiotherapist = new Physiotherapist(104, "John Stockholm", new String[]{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday"}, 60);
+        System.out.println(physiotherapist);
+
     }
 }
