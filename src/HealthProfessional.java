@@ -34,4 +34,10 @@ public abstract class HealthProfessional {
     public String[] getWorkingDays() {
         return workingDays;
     }
+
+    /**
+     * Each type of professional must state its own role title.
+     * @return the role name, e.g. "Surgeon"
+     */
+        public abstract String getRole();
 }
