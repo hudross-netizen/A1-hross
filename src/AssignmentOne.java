@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 /**
  * PROG2004 Assessment 1 - Health service appointment system.
  * Demonstrates the solution for Parts 3 and 6.
@@ -19,6 +20,19 @@ public class AssignmentOne {
 
         Physiotherapist physiotherapist = new Physiotherapist(104, "John Stockholm", new String[]{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday"}, 60);
         System.out.println(physiotherapist);
+
+        System.out.println();
+        System.out.println("--- Part 3: printing all professionals through one list ---");
+
+        ArrayList<HealthProfessional> professionals = new ArrayList<HealthProfessional>();
+        professionals.add(gp);
+        professionals.add(nurse);
+        professionals.add(surgeon);
+        professionals.add(physiotherapist);
+
+        for (int i = 0; i < professionals.size(); i++) {
+            System.out.println(professionals.get(i));
+        }
 
     }
 }
