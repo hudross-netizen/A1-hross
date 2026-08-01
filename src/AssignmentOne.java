@@ -9,6 +9,7 @@ public class AssignmentOne {
         // HealthProfessional hp = new HealthProfessional(1, "Test", new String[]{"Monday"});  // won't compile - abstract!
         GeneralPractitioner gp = new GeneralPractitioner(101, "Dr Sarah Chen", new String[]{"Monday", "Wednesday"}, 85.50);
         System.out.println(gp.getName() + " - " + gp.getRole());
+        System.out.println(gp);
 
     }
 }

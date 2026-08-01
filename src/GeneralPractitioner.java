@@ -25,4 +25,12 @@ public class GeneralPractitioner extends HealthProfessional {
     public String getRole() {
         return "General Practitioner";
     }
+
+    /**
+     * @return the shared details from the parent plus the GP's consultation fee
+     */
+    @Override
+    public String toString() {
+        return super.toString() + " | Consultation fee: $" + consultationFee;
+    }
 }

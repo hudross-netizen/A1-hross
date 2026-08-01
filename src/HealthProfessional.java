@@ -36,6 +36,23 @@ public abstract class HealthProfessional {
     }
 
     /**
+     * Builds a readable description of the professional's shared details,
+     * including the role provided by the specific subclass.
+     * @return the formatted details as one line of text
+     */
+    @Override
+    public String toString() {
+        String days = "";
+        for (int i = 0; i < workingDays.length; i++) {
+            days = days + workingDays[i];
+            if (i < workingDays.length - 1) {
+                days = days + ", ";
+            }
+        }
+        return "ID: " + id + " | Name: " + name + " | Role: " + getRole() + " | Working days: " + days;
+    }
+
+    /**
      * Each type of professional must state its own role title.
      * @return the role name, e.g. "Surgeon"
      */
