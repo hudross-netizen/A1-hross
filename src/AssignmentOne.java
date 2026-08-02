@@ -34,5 +34,11 @@ public class AssignmentOne {
             System.out.println(professionals.get(i));
         }
 
+        System.out.println();
+        System.out.println("--- Part 4 test ---");
+        Patient amy = new Patient("Amy Wu", "0412 345 678");
+        Appointment test = new Appointment(amy, gp, "08:30");
+        System.out.println(test);
+
     }
 }
