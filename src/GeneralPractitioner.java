@@ -17,6 +17,17 @@ public class GeneralPractitioner extends HealthProfessional {
         this.consultationFee = consultationFee;
     }
 
+    /**
+     * Creates a general practitioner with the standard default consultation fee.
+     * @param id unique numeric identifier
+     * @param name the professional's full name
+     * @param workingDays fixed set of working days
+     */
+
+    public GeneralPractitioner(int id, String name, String[] workingDays) {
+        this (id, name, workingDays, 80.00);
+    }
+
     public double getConsultationFee() {
         return consultationFee;
     }

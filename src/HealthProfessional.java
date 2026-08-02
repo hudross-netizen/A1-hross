@@ -52,6 +52,38 @@ public abstract class HealthProfessional {
         return "ID: " + id + " | Name: " + name + " | Role: " + getRole() + " | Working days: " + days;
     }
 
+        /**
+     * Two health professionals are considered the same person
+     * when they have the same unique ID.
+     * @param obj the object to compare against
+     * @return true if the other object is a health professional with the same ID
+     */
+
+        @Override
+        public boolean equals(Object obj) {
+
+            if (this == obj) {
+                return true;
+            }
+
+            if (!(obj instanceof HealthProfessional)) {
+                return false;
+            }
+            HealthProfessional other = (HealthProfessional) obj;
+            return this.id == other.id;
+
+        }
+
+    /**
+     * @return a hash code based on the ID, consistent with equals()
+     */
+
+        @Override
+        public int hashCode() {
+            return id;
+        }
+
+
     /**
      * Each type of professional must state its own role title.
      * @return the role name, e.g. "Surgeon"
